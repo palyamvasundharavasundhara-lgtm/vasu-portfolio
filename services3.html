@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        padding:0px;
+        margin:0px;
+        text-decoration: none;
+        
+    }
+    :root{
+        --text-color:#fff;
+        --first-bg-color:#191f36;
+        --second-bg-color:#262b40;
+        --btn-color:#59b2f4;
+    }
+    .header {
+        display:flex;
+        justify-content: space-between;
+        min-width:100vw;
+        background-color:var(--first-bg-color);
+        padding:1rem 9%;
+        border:2px solid white;
+        position:fixed;
+        
+    }
+    .header a{
+        color: #fff;
+    }
+    .logo{
+        font-weight: 800;
+        font-size: 1.6rem;
+    }
+    .navbar a{
+        font-weight: 700;
+        font-size: 1rem; 
+    }
+    .navbar{
+        display:flex;
+        justify-content: space-around;
+        width:45%
+    }
+    .services{
+        padding-top:8rem;
+        display:flex;
+        flex-direction: column;
+        align-items:center;
+        min-height: 100vh;
+        background-color: var(--first-bg-color);
+        color: var(--text-color);
+    }
+    .heading{
+        font-size:2.5rem;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    .heading span{
+        color: var(--btn-color);
+    }
+    .services-content{
+        display:flex;
+        width:80%;
+        gap:5rem;
+        justify-content: center;
+    }
+    .services-items{
+        background-color: var(--second-bg-color);
+        padding:2rem;
+        text-align: center;
+        border-radius: 2rem;
+        transition: 0.4s ease;
+        display: flex;
+        flex-direction: column;
+    }
+    .services-items:hover{
+        outline:2px solid var(--btn-color);
+        transform: translateY(-10px);
+    }
+    .services-items i{
+        font-size: 3rem;
+        color: var(--btn-color);
+        margin-bottom: 1rem;
+    }
+    .services-items h2{
+        margin-bottom: 1rem;
+        font-size: 1.4rem;
+        font-weight: 700;
+    }
+    .services-items p{
+        margin-bottom: 2rem;
+        line-height: 1.5rem;
+        flex-grow:1;
+    }
+    .btn{
+        background-color: var(--btn-color);
+        padding:0.6rem 1.5rem;
+        border-radius: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+        color: var(--text-color);
+    }
+    .btn:hover{
+        box-shadow: 0 0 15px var(--btn-color);
+    }
+</style>
+<body>
+    <header class="header">
+        <a href="portfolio" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="home2.html">Home</a>
+            <a href="about3.html">About</a>
+            <a href="services3.html">Services</a>
+            <a href="myskills3.html">MySkills</a>
+            <a href="contacts3.html">Contacts</a>
+        </nav>
+    </header>
+    <section class="services">
+        <h1 class="heading">My <span>Services</span></h1>
+        <div class="services-content">
+            <div class="services-items">
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p> Specializes in creating custom websites that drive results. From responsive designs to complex web applications, we leverage the latest technologies to build fast, secure, and scalable solutions.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+            <div class="services-items">
+                <i class="fa-solid fa-database"></i>
+                <h2>Database Development</h2>
+                <p>We design and deploy robust databases that power your business. From data modeling to optimization, our solutions ensure data integrity, security, and scalability.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+            <div class="services-items">
+                <i class="fa-solid fa-python"></i>
+                <h2>python</h2>
+                <p>We offer custom Python development services to help businesses automate processes, analyze data, and build scalable applications. Our team works with popular frameworks like Django, Flask, and Pandas to deliver tailored solutions.</p>
+                <a href="" class="btn">Readmore</a>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>

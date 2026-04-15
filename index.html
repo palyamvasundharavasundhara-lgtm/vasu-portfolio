@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+    *{
+        box-sizing: border-box;
+        padding:0px;
+        margin:0px;
+        text-decoration: none;
+        
+    }
+    :root{
+        --text-color:#fff;
+        --first-bg-color:#191f36;
+        --second-bg-color:#262b40;
+        --btn-color:#59b2f4;
+    }
+    .header {
+        display:flex;
+        justify-content: space-between;
+        min-width:100vw;
+        background-color:var(--first-bg-color);
+        padding:1rem 9%;
+        border:2px solid white;
+        position:fixed;
+        
+    }
+    .header a{
+        color: #fff;
+    }
+    .navbar{
+        display:flex;
+        justify-content: space-around;
+        width:45%
+    }
+    .logo{
+        font-weight: 800;
+        font-size: 1.6rem;
+    }
+    .navbar a{
+        font-weight: 700;
+        font-size: 1rem; 
+    }
+
+    .home{
+        display: flex;
+        justify-content: space-around;
+        min-height:100vh;
+        padding:8rem 10% 4rem;
+        background-color: var(--second-bg-color);
+        color: var(--text-color);
+    }
+    .home-content h2{
+        font-size: 2.2rem;
+        font-weight: 800;
+    }
+    .home-content h2 span{
+        color: var(--btn-color);
+    }
+    .home-content h1{
+        font-weight: 700;
+        font-size: 3rem;
+    }
+    .home-content p{
+        margin-top: 1rem;
+        font-weight: 500;
+        margin-bottom: 1.5rem;
+    }
+    .social{
+        display:flex;
+        gap:2rem;
+    }
+    .social a{
+            border:0.2rem solid var(--btn-color);
+            border-radius: 50%;
+            padding: 0.6rem;
+            color: var(--btn-color);
+            height:2.5rem;
+            margin-bottom:2rem ;    
+    }
+    .social a:hover{
+        background-color: var(--btn-color);
+        color: var(--second-bg-color);
+        box-shadow:0 0 1rem var(--btn-color)
+    }
+    .btn{
+        background-color: var(--btn-color);
+        padding:0.7rem 2rem;
+        border-radius: 4rem;
+        box-shadow: 0 0 2rem var(--btn-color);
+        font-weight: 600;
+    }
+    .btn:hover{
+        box-shadow: none;
+    }
+    .home_img img{
+        width:20vw;
+        height:45vh;
+        border-radius: 50%;
+        animation:Floatimage 2s ease-in-out 2s infinite;
+    }
+    @keyframes Floatimage{
+        0%{
+            transform:translateY(0);
+        }
+        50%{
+            transform: translateY(2rem);
+        }
+    }
+</style>
+</head>
+<body>
+    <header class="header">
+        <a href="portfolio" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="home2.html">Home</a>
+
+            <a href="about3.html">About</a>
+            <a href="services3.html">Services</a>
+            <a href="myskills3.html">MySkills</a>
+            <a href="contacts3.html">Contacts</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-content">
+            <h2>Hi! myself</h2>
+            <h1>palem vasundhara</h1>
+            <h2>and <span>I am a Frontend Developer</span></h2>
+            <p>A motivated Computer Science and Engineering graduate (2025) with strong skills in Python, SQL , HTML, CSS.Certified in Full Stack Development, Artificial Intelligence, and NPTEL courses, with practical internship experience. Passionate about applying problem-solving, software development, and AI techniques to contribute to organizational success.   </p>
+            <div class="social">
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+            <a href="" class="btn">Download Cv</a>
+        </div>
+        <div>
+            <div class="home_img">
+               <img src="chitti1.jpeg">
+                
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>
